@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+    <div class="heart" style="left: 30%; animation-delay: 2s;">❤️</div>
+    <div class="heart" style="left: 60%; animation-delay: 4s;">❤️</div>
+    <div class="heart" style="left: 85%; animation-delay: 1s;">❤️</div>
+
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">
+                <h1>Happy 19th Birthday Love!</h1>
+                <p>Happy Birthday Love! Another year added sa imong edad, pero menos gihapon kaayo kay wa nitubo hehe. Bitaw, thankful kaayo ko nga naa ka sa akong kinabuhi ug kabalo ka ana. Salamat sa imong love, care, patience, ug sa tanang efforts nga imong gihatag matag adlaw. I pray nga hatagan ka ug maayong panglawas, kalipay, ug daghang blessings ni Lord na iguide ka niya sa imong mga plano sa life. Deserve nimo tanan kay kabalo ko kung unsa ka kugihan ug kabuotan. Enjoy your special day, ayaw sig palabig kasuko kay matigulang kag dali HAHAHA.</p>
+                <h3>Iloveyousomuch. Happy Birthday Love! ❤️🎉</h3>   
+            </div>
+            
+            <div class="card-back">
+                <h2>Happy 3rd Anniversary Love!</h2>
+                <p>Three years na diay ta, pero makahuna-huna gihapon ko unsaon nako pag-antos sa imong ka-yagit ug ka-samok. Bitaw, thank you kaayo sa tulo ka tuig nga puno sa love, laughter, memories, ug bisan sa mga tampuhan nga atong nalabyan. Salamat kay nagpabilin ka bisan usahay lisod ko sabton ug usahay ikaw pud lisod sabton. Thank you sa imong paghigugma, pagsabot, ug pag-atiman sa atoa nga relasyon. Here's to more years of kulitan, adventures, achievements, ug pagtinabangay sa tanang pagsulay nga moabot. Ikaw gihapon ang akong favorite person ug favorite kauban sa tanan. Happy 3rd Anniversary Love!. I love you always. ❤️</p>
+                <button class="moment-btn" onclick="showMoments()">Best pictures together</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="galleryModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Our Best Moments</h2>
+            <div class="gallery-grid">
+                <img src="photo1.jpg" alt="Moment 1">
+                <img src="photo2.jpg" alt="Moment 2">
+                <img src="photo3.jpg" alt="Moment 3">
+                <img src="photo4.jpg" alt="Moment 4">
+                <img src="photo5.jpg" alt="Moment 5">
+                <img src="photo6.jpg" alt="Moment 6">
+                <img src="photo7.jpg" alt="Moment 7">
+                <img src="photo8.jpg" alt="Moment 8">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showMoments() { document.getElementById('galleryModal').style.display = "block"; }
+        function closeGallery() { document.getElementById('galleryModal').style.display = "none"; }
+    </script>
+</body>
+</html>
